@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+
+// 主题色
+$primary-color: #409EFF;
+$success-color: #67C23A;
+$warning-color: #E6A23C;
+$danger-color: #F56C6C;
+$info-color: #909399;
+
+// 植被相关颜色
+$vegetation-high: #006400;
+$vegetation-medium: #32CD32;
+$vegetation-low: #ADFF2F;
+$non-vegetation: #8B4513;
+
+// 布局
+.layout-container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #2E7D32 0%, #1B5E20 100%);
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  height: 60px;
+  background: white;
+  border-bottom: 1px solid #e4e7ed;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+// 卡片样式
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ebeef5;
+  
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #303133;
+  }
+}
+
+// 统计卡片
+.stat-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  
+  .stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-right: 15px;
+    
+    &.green { background: rgba(103, 194, 58, 0.1); color: $success-color; }
+    &.blue { background: rgba(64, 158, 255, 0.1); color: $primary-color; }
+    &.orange { background: rgba(230, 162, 60, 0.1); color: $warning-color; }
+    &.red { background: rgba(245, 108, 108, 0.1); color: $danger-color; }
+  }
+  
+  .stat-info {
+    h4 {
+      font-size: 24px;
+      font-weight: 600;
+      color: #303133;
+      margin-bottom: 5px;
+    }
+    p {
+      font-size: 14px;
+      color: #909399;
+    }
+  }
+}
+
+// 地图容器
+.map-container {
+  width: 100%;
+  height: 500px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+// 图表容器
+.chart-container {
+  width: 100%;
+  height: 300px;
+}
+
+// 登录页面
+.login-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1B5E20 0%, #4CAF50 50%, #81C784 100%);
+}
+
+.login-box {
+  width: 400px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  
+  .login-header {
+    text-align: center;
+    margin-bottom: 30px;
+    
+    h2 {
+      font-size: 24px;
+      color: #2E7D32;
+      margin-bottom: 10px;
+    }
+    
+    p {
+      color: #909399;
+      font-size: 14px;
+    }
+  }
+}
+
+// 响应式
+@media (max-width: 768px) {
+  .sidebar {
+    width: 64px;
+  }
+  
+  .login-box {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
